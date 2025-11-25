@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projeto Integrador</title>
+    <!DOCTYPE html>
+    <html lang="pt-br">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Projeto Integrador</title>
+        <link rel="stylesheet" href="styles/fotos.css" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+          rel="stylesheet"
+        />
+        <link
+          rel="shortcut icon"
+          href="assets/images/www.png"
+          type="image/x-icon"
+        />
+      </head>
+
+      <body class="with-sidebars">
+        <div class="sidebar">
+          <h3>Links Rápidos</h3>
+          <ul>
+            <li><a href="#explicacao">Sobre o Projeto</a></li>
+            <li><a href="projetos.html">Cursos</a></li>
+            <li><a href="participantes.html">Participantes</a></li>
+            <li><a href="quiz.html">Quiz</a></li>
+            <li><a href=""></a></li>
+            <li><a href="https://unifagoc.edu.br/" target="_blank">UNIFAGOC</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar left-sidebar">
+          <h3>Sobre a Unifagoc</h3>
+          <p>
+            A Unifagoc é referência em ensino de qualidade, promovendo inovação e
+            inclusão. Aqui, cada estudante tem espaço para crescer, aprender e
+            transformar o futuro.
+          </p>
+          <p>
+            Com professores dedicados e infraestrutura moderna, a Unifagoc
+            impulsiona seu sucesso acadêmico e profissional.
+          </p>
+        </div>
+
+        <button id="btnTopo" title="Voltar ao topo">⬆</button>
+
+        <header>
+          <a href="https://unifagoc.edu.br/">
+            <img src="assets/images/Uni.png" alt="Logo" id="unifagoc" />
+          </a>
+          <h1 id="titulo">Projeto Integrador</h1>
+          <div class="espaco-vazio"></div>
+        </header>
+
+        <nav class="grade">
+          <a href="index.html"><div>Home</div></a>
+          <a href="projetos.html"><div>Cursos</div></a>
+          <a href="integrantes.html"><div>Integrantes</div></a>
+          <a href="quiz.html"><div>Quiz</div></a>
+          <a href="fotos.html"><div>Fotos</div></a>
+        </nav>
+
+        <h1 id="explicacao">Fotos da apresentação</h1>
+
+        <main>
+          <section>
+      <div class="galeria">
+        <img
+          src="assets/fotosapresentação/apresentação1.jpeg"
+          alt="Foto1"
+          width="48%"
+        />
+        <img
+          src="assets/fotosapresentação/apresentação2.jpeg"
+          alt="Foto2"
+          width="48%"
+        />
+      </div>
+      <br/>
+      O time da <strong>Computação</strong> foi à
+      <strong>Escola Raul Soares</strong> junto com os cursos de
+      <strong>Pedagogia</strong>, <strong>Odontologia</strong> e
+      <strong>Direito</strong> para demonstrar e conscientizar os alunos
+      sobre os perigos do o uso excessivo de celular no dia a dia.
+      <br/>
+
+    </section>
+          <section>
+      <div class="galeria">
+        <img
+          src="assets/fotosapresentação/apresentação3.jpeg"
+          alt="Foto3"
+          width="48%"
+        />
+        <img
+          src="assets/fotosapresentação/apresentação4.jpeg"
+          alt="Foto4"
+          width="48%"
+        />
+      </div>
+      <br/>
+      Junto da <strong>conscientização</strong> levada aos alunos, os cursos também levaram
+      sua <strong>experiência de como é estudar na UNIFAGOC</strong> para <strong>ajudar os alunos a
+      se decidirem</strong> qual o <strong>curso que eles gostariam de focar como carreira</strong>
+      para que nenhum deles se arrependam de qualquer escolha que façam no
+      futuro.
+      <br/>
+    </section>
+
+    <section>
+      <div class="galeria">
+        <img
+          src="assets/fotosapresentação/apresentação6.jpeg"
+          alt="Foto6"
+          width="80%"
+        />
+      </div>
+      <br/>
+      Além de <strong>desenvolver habilidades técnicas</strong>, o projeto estimula a
+      <strong>comunicação</strong>, <strong>liderança</strong>, <strong>responsabilidade social</strong> e <strong>ética profissional</strong>.
+      A cada semestre, novas temáticas são propostas, com foco em áreas
+      <strong>multidisciplinares</strong> e <strong>colaborativas</strong>.
+      <br/>
+    </section>
+
+        </main>
+
+        <footer>UNIFAGOC <span id="ano"></span></footer>
+
+        <script>
+          function toggleTexto() {
+            const texto = document.getElementById("texto");
+            const btn = document.getElementById("toggleBtn");
+            if (texto.style.display === "none") {
+              texto.style.display = "block";
+              btn.innerText = "Ocultar texto";
+            } else {
+              texto.style.display = "none";
+              btn.innerText = "Mostrar texto";
+            }
+          }
+
+          document.getElementById("ano").textContent = new Date().getFullYear();
+
+          const btnTopo = document.getElementById("btnTopo");
+
+          window.addEventListener("scroll", () => {
+            if (window.scrollY > 100) {
+              btnTopo.classList.add('show');
+            } else {
+              btnTopo.classList.remove('show');
+            }
+          });
+
+          btnTopo.addEventListener("click", () => {
+            window.scrollTo({
+              top: 0,
+              behavior: "smooth",
+            });
+          });
+        </script>
+      </body>
+    </html>

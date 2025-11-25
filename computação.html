@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Computação — Projeto Integrador</title>
+    <link rel="stylesheet" href="styles/cursos.css" />
+  </head>
+  <body>
+    <button id="btnTopo" title="Voltar ao topo">⬆</button>
+
+    <header>
+      <a href="https://unifagoc.edu.br/">
+        <img src="assets/images/Uni.png" alt="Logo" id="unifagoc" />
+      </a>
+      <h1 id="titulo">Projeto Integrador</h1>
+      <div class="espaco-vazio"></div>
+    </header>
+
+    <nav class="grade">
+      <a href="index.html"><div>Home</div></a>
+      <a href="projetos.html"><div>Cursos</div></a>
+      <a href="integrantes.html"><div>Integrantes</div></a>
+      <a href="quiz.html"><div>Quiz</div></a>
+      <a href="fotos.html"><div>Fotos</div></a>
+    </nav>
+
+    <h1 id="explicação">Sobre a Computação</h1>
+
+    <main>
+      <section class="side-by-side">
+        <div id="texto">
+          <p>
+            O curso de Ciências da Computação é voltado para quem deseja
+            <span class="marcado">entender como a tecnologia funciona</span>
+            e como ela pode ser usada para
+            <span class="marcado">resolver problemas do mundo real</span>.
+            Durante a graduação, os estudantes desenvolvem
+            <span class="marcado"
+              >habilidades para criar sistemas, softwares e soluções
+              digitais</span
+            >
+            que impactam diretamente o dia a dia das pessoas e das empresas.
+          </p>
+		  <br>
+          <p>
+            Com a <span class="marcado">transformação digital</span> acelerando
+            mudanças em todos os setores, a formação em Ciências da Computação
+            se torna ainda mais relevante. A maioria das empresas busca
+            <span class="marcado">profissionais preparados</span>
+            para lidar com os desafios e as oportunidades da era digital.
+          </p>
+		  <br>
+          <p>
+            Quem escolhe essa área encontra um
+            <span class="marcado">mercado de trabalho amplo</span>, com
+            <span class="marcado">demanda por inovação e eficiência</span>. O
+            profissional pode atuar em segmentos como saúde, educação e
+            entretenimento, sempre com foco na
+            <span class="marcado">criação de soluções tecnológicas</span>.
+          </p>
+
+          <p>
+            Além disso, o curso estimula o
+            <span class="marcado">pensamento lógico</span>, a
+            <span class="marcado">criatividade</span> e a
+            <span class="marcado">capacidade de adaptação</span> características
+            essenciais no cenário atual.
+          </p>
+		</section>
+	</div>
+        <img
+        src="assets/images/computação.jpeg"
+        alt="Computação"
+        id="imagem"
+        style="display: block; margin-left: auto; margin-right: auto"
+      />
+      
+    </main>
+
+    <footer>UNIFAGOC <span id="ano"></span></footer>
+
+    <script>
+      document.getElementById("ano").textContent = new Date().getFullYear();
+
+      const btnTopo = document.getElementById("btnTopo");
+
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 100) {
+          btnTopo.classList.add("show");
+        } else {
+          btnTopo.classList.remove("show");
+        }
+      });
+
+      btnTopo.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    </script>
+  </body>
+</html>

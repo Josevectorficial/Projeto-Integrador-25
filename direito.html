@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projeto integrador</title>
+    <link rel="stylesheet" href="styles/cursos.css" />
+    <link
+      rel="shortcut icon"
+      href="assets/images/www.png"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <button id="btnTopo" title="Voltar ao topo">⬆</button>
+
+    <header>
+      <a href="https://unifagoc.edu.br/">
+        <img src="assets/images/Uni.png" alt="Logo" id="unifagoc" />
+      </a>
+      <h1 id="titulo">Projeto Integrador</h1>
+      <div class="espaco-vazio"></div>
+    </header>
+
+    <nav class="grade">
+      <a href="index.html"><div>Home</div></a>
+      <a href="projetos.html"><div>Cursos</div></a>
+      <a href="integrantes.html"><div>Integrantes</div></a>
+      <a href="quiz.html"><div>Quiz</div></a>
+      <a href="fotos.html"><div>Fotos</div></a>
+    </nav>
+
+    <h1 id="explicacao">Sobre o Direito</h1>
+
+    <main
+      style="display: flex; align-items: flex-start; gap: 20px; padding: 20px"
+    >
+      <div id="texto" style="width: 55%;">
+        <section>
+          <p>
+            O curso de Direito desempenha um papel essencial na construção <span class="marcado">uma sociedade mais justa, ética e equilibrada</span>.
+            A formação jurídica vai além do estudo das leis, abrangendo também <span class="marcado">aspectos sociais, humanos e emocionais</span> que influenciam diretamente a relação entre as pessoas e o sistema de justiça.
+          </p>
+
+          <br />
+
+          <p>
+            Diante de questões sensíveis, como conflitos interpessoais ou situações de vulnerabilidade, o profissional do Direito atua com <span class="marcado">empatia</span>, <span class="marcado">escuta ativa</span> e <span class="marcado">responsabilidade social</span>, buscando  promover o diálogo e soluções que respeitem a <span class="marcado">dignidade humana</span>.
+          </p>
+
+          <br />
+
+          <p>
+            Por meio do desenvolvimento do <span class="marcado">pensamento crítico</span>, da <span class="marcado">argumentação</span> e da <span class="marcado">mediação</span>, o estudante de Direito aprende a lidar com desafios complexos, contribuindo para a defesa dos <span class="marcado">direitos individuais e coletivos</span> e para o fortalecimento da <span class="marcado">cidadania</span>.
+          </p>
+
+        </section>
+      </div>
+
+      <img
+        src="assets/images/direito.png"
+        alt="Direito"
+        id="imagem"
+        style="width: 25%; height: auto; align-self: center;"
+      />
+    </main>
+
+    <footer>UNIFAGOC <span id="ano"></span></footer>
+
+    <script>
+      document.getElementById("ano").textContent = new Date().getFullYear();
+
+      const btnTopo = document.getElementById("btnTopo");
+
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 100) {
+          btnTopo.classList.add("show");
+        } else {
+          btnTopo.classList.remove("show");
+        }
+      });
+
+      btnTopo.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    </script>
+  </body>
+</html>

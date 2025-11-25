@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projeto integrador</title>
+    <link rel="stylesheet" href="styles/cursos.css" />
+    <link
+      rel="shortcut icon"
+      href="assets/images/www.png"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <button id="btnTopo" title="Voltar ao topo">⬆</button>
+
+    <header>
+      <a href="https://unifagoc.edu.br/">
+        <img src="assets/images/Uni.png" alt="Logo" id="unifagoc" />
+      </a>
+      <h1 id="titulo">Projeto Integrador</h1>
+      <div class="espaco-vazio"></div>
+    </header>
+
+    <nav class="grade">
+      <a href="index.html"><div>Home</div></a>
+      <a href="projetos.html"><div>Cursos</div></a>
+      <a href="integrantes.html"><div>Integrantes</div></a>
+      <a href="quiz.html"><div>Quiz</div></a>
+      <a href="fotos.html"><div>Fotos</div></a>
+    </nav>
+
+    <h1 id="explicacao">Sobre a Odontologia</h1>
+
+    <main>
+      <section class="side-by-side">
+        <div id="texto">
+
+          <br/>
+
+          <p>
+           A Odontologia exerce um papel fundamental na promoção da <span class="marcado">saúde integral</span> , atuando não apenas no cuidado com a boca, mas também no <span class="marcado">bem-estar físico, emocional e social</span> dos pacientes.
+          </p>
+
+          <br/>
+
+          <p>
+          Ao lidar com situações que envolvem <span class="marcado">dor</span>, <span class="marcado">insegurança</span> ou <span class="marcado">ansiedade</span>, especialmente durante procedimentos clínicos, o cirurgião-dentista utiliza uma abordagem <span class="marcado">acolhedora</span> e <span class="marcado">humanizada</span>, proporcionando maior <span class="marcado">tranquilidade</span> e <span class="marcado">confiança</span> ao paciente.
+          </p>
+          <br />
+          <p>
+            Por meio de práticas preventivas, orientações educativas e técnicas específicas, a Odontologia contribui para a <span class="marcado">autoestima</span>, para o <span class="marcado">autocuidado</span> e para a melhoria da <span class="marcado">qualidade de vida</span>. Assim, ela vai muito além da estética ou da função mastigatória, tornando-se uma aliada no <span class="marcado">equilíbrio emocional</span> e na <span class="marcado">saúde global</span>.
+          </p>
+
+          <br/>
+          
+        </div>
+
+      </section>
+
+      <img
+        src="assets/images/odontologia.jpeg"
+        alt="Odontologia"
+        id="imagem"
+        style="display: block; margin-left: auto; margin-right: auto"
+      />
+    </main>
+
+    <footer>UNIFAGOC <span id="ano"></span></footer>
+
+    <script>
+      document.getElementById("ano").textContent = new Date().getFullYear();
+
+      const btnTopo = document.getElementById("btnTopo");
+
+      window.addEventListener("scroll", () => {
+        if (window.scrollY > 100) {
+          btnTopo.classList.add("show");
+        } else {
+          btnTopo.classList.remove("show");
+        }
+      });
+
+      btnTopo.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    </script>
+  </body>
+</html>
